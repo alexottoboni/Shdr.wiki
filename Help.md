@@ -14,7 +14,7 @@ This is the help page for Shdr
 ## <a id="upmodes"></a>Update modes
 ### <a id="upauto"></a>Auto Update
 This update mode will recompile your shaders and update the viewer upon every keystroke in the editor. Choose auto update if you would like to see your changes immediately. If you are experiencing delays or lags in this mode, please use a less demanding update mode.
- ### <a id="upenter"></a>ENTER Update
+### <a id="upenter"></a>ENTER Update
 This mode will update the viewer everytime the key is used in the editor.
 ### <a id="upctrls"></a>Ctrl+S Update
 This mode will update the viewer everytime the key combination <CTRL> and <S> is used in the editor.
