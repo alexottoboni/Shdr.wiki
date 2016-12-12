@@ -15,4 +15,4 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 ##Video Demo
 
 ##Screenshots
-![Model](file:///Users/ansleychen/Desktop/uploadModel.png)
+![model](https://drive.google.com/drive/folders/0B_1At0_5vzk_MjQ2TUROemsyMVE)
