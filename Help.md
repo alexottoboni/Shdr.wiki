@@ -9,6 +9,7 @@ This is the help page for Shdr
 * [Available Attributes](#attr)
    * [Default Vertex](#defvs)
    * [Default Fragment](#deffs)
+   * [Uniforms](#deffs)
 
 ## <a id="upmodes"></a>Update modes
 ### <a id="upauto"></a>Auto Update
@@ -65,8 +66,32 @@ uniform vec2 resolution;
 varying vec3 fPosition;
 varying vec3 fNormal;
 
+uniform vec3 MatAmb;
+uniform vec3 MatDif;
+uniform vec3 MatSpec;
+uniform float shine;
+
 void main()
-   {
-   gl_FragColor = vec4(fNormal, 1.0);
+{
+  vec3 lightColor = vec3(1.0, 1.0, 1.0);
+  vec3 lightPos = vec3(1.0, 1.0, 1.0);
+  float diffuseDot = dot(normalize(fNormal), normalize(lightPos));
+  vec3 diffuse = MatDif * max(0.0, diffuseDot) * lightColor;
+  vec3 reflectance = normalize(normalize(-lightPos) + (2.0 * diffuseDot * normalize(fNormal)));
+
+  float specularDot = dot(normalize(-fPosition), reflectance);
+
+  vec3 specular = MatSpec * pow(max(0.0, specularDot), shine) * lightColor;
+  vec3 ambient = MatAmb * lightColor;
+  vec3 fragColor = ambient + specular + diffuse;
+
+  gl_FragColor = vec4(fragColor, 1.0);
 }
+```
+### <a id="deffs"></a>Uniforms
+```
+vec3 MatAmb = vec3(0.24725, 0.1995, 0.0745);
+vec3 MatDif = vec3(0.75164, 0.60648, 0.22648);
+vec3 MatSpec = vec3(0.628281, 0.555802, 0.366065);
+float shine = 0.4;
 ```
