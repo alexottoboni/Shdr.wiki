@@ -9,7 +9,7 @@ This is the help page for Shdr
 * [Available Attributes](#attr)
    * [Default Vertex](#defvs)
    * [Default Fragment](#deffs)
-   * [Uniforms](#deffs)
+   * [Uniforms](#defuni)
 
 ## <a id="upmodes"></a>Update modes
 ### <a id="upauto"></a>Auto Update
@@ -88,7 +88,7 @@ void main()
   gl_FragColor = vec4(fragColor, 1.0);
 }
 ```
-### <a id="deffs"></a>Uniforms
+### <a id="defuni"></a>Uniforms
 ```
 vec3 MatAmb = vec3(0.24725, 0.1995, 0.0745);
 vec3 MatDif = vec3(0.75164, 0.60648, 0.22648);
