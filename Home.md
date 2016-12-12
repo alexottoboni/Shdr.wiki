@@ -10,4 +10,4 @@ Team Melee is made up of:
 - Alex Ottoboni
 - Andrew Tran
 
-On this fork we will be adding support for custom uniforms to Shdr. This will allow users to control things like color and specularity within the program. We are also adding the capability to upload and display custom 3D models in .obj format.
+On this fork we will be adding support for custom uniforms to Shdr. This will allow users to control things like color and specularity within the program. We are also adding the capability to upload and display custom 3D models in .js format.
