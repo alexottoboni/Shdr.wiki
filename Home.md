@@ -19,8 +19,13 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 [![demo](http://img.youtube.com/vi/5qPRG0NcWBM/0.jpg)](http://www.youtube.com/watch?v=5qPRG0NcWBM "Shdr Demo")
 
 ##Screenshots
+### Model Selection
 ![Model Upload](http://i.imgur.com/sM3hvU3.png)
 ![Model Selection](http://i.imgur.com/e11DV8W.png)
+### Textures and Uniforms
+![Uniforms](http://i.imgur.com/5lqfDoP.png)
+![Texture Upload](http://i.imgur.com/Gouc9xq.png)
+![Texture Uniform](http://i.imgur.com/beUVwQM.png)
 
 ##Description of Methods Used
 
