@@ -4,11 +4,11 @@ Shdr is an online ESSL (GLSL) shader editor, viewer, and validator powered by We
 
 ##Team Melee is made up of:
 
-- Joey Arhar
-- Ansley Chen
-- Evan Cooper
-- Alex Ottoboni
-- Andrew Tran
+- Joey Arhar (Code)
+- Ansley Chen (Video)
+- Evan Cooper (Documentation)
+- Alex Ottoboni (Code)
+- Andrew Tran (Code)
 
 On this fork we will be adding support for custom uniforms to Shdr. This will allow users to control things like color and specularity within the program. We are also adding the capability to upload and display custom 3D models in .js format.
 
