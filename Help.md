@@ -95,3 +95,4 @@ vec3 MatDif = vec3(0.75164, 0.60648, 0.22648);
 vec3 MatSpec = vec3(0.628281, 0.555802, 0.366065);
 float shine = 0.4;
 ```
+You can add vec3, vec2, float, and boolean type variables as a uniform.
