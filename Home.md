@@ -14,5 +14,7 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 
 ##Video Demo
 
+[![demo](http://img.youtube.com/vi/5qPRG0NcWBM/0.jpg)](http://www.youtube.com/watch?v=5qPRG0NcWBM "Shdr Demo")
+
 ##Screenshots
-To view the screenshots, go here: [Figure with captions](https://drive.google.com/open?id=0B_1At0_5vzk_RVVvMlBQVG9XcDA)
+To view the screenshots, go here: [Figures with captions](https://drive.google.com/open?id=0B_1At0_5vzk_RVVvMlBQVG9XcDA)
