@@ -30,6 +30,8 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 ##Description of Methods Used
 
 - CPE 430 to create Uniform programming language
+- Three.js documentation to add uniforms and textures
+- Adobe Premier Pro to create the video
 
 ##Summary and Future Work
 
