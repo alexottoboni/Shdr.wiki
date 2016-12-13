@@ -10,7 +10,9 @@ Shdr is an online ESSL (GLSL) shader editor, viewer, and validator powered by We
 - Alex Ottoboni (Code)
 - Andrew Tran (Code)
 
-On this fork we will be adding support for custom uniforms to Shdr. This will allow users to control things like color and specularity within the program. We are also adding the capability to upload and display custom 3D models in .js format.
+##Abstract
+
+On this fork we will be adding support for custom uniforms to Shdr. This will allow users to control things like color and specularity within the program. We are also adding the capability to upload and display custom 3D models in .js format. Currently, shdr uses a prebuilt set of uniforms within WebGL. We will be editing this to allow users to create and add their own uniforms to this set.
 
 ##Video Demo
 
