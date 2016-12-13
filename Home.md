@@ -21,3 +21,11 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 ##Screenshots
 ![](http://imgur.com/download/fz1ojWG)
 To view the screenshots, go here: [Figures with captions](https://drive.google.com/open?id=0B_1At0_5vzk_RVVvMlBQVG9XcDA)
+
+##Description of Methods Used
+
+##Summary and Future Work
+
+Over the past few weeks working on this project, we've all gotten better acquainted with Shdr and the languages that it uses, JavaScript and WebGL. As the result of our research, we were relatively quickly able to find a way to add the functionality we wanted to.
+
+The potential for future work is extensive, since there are still many things that Shdr does not support, but are capabilities of WebGL. Any member of the team could decide to continue working with the original creator to add more and more functionality to Shdr in a myriad of ways.
