@@ -29,6 +29,8 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 
 ##Description of Methods Used
 
+CPE 430 to create Uniform programming language
+
 ##Summary and Future Work
 
 Over the past few weeks working on this project, we've all gotten better acquainted with Shdr and the languages that it uses, JavaScript and WebGL. As the result of our research, we were relatively quickly able to find a way to add the functionality we wanted to.
