@@ -28,12 +28,35 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 ![Texture Upload](http://i.imgur.com/Gouc9xq.png)
 ![Texture Uniform](http://i.imgur.com/beUVwQM.png)
 
+##Usage
+To add a uniform value to the shader, enter a statement in the following form in the Uniforms menu:
+<type> <name> = <value>;
+
+Some examples of valid uniform statements include:
+vec3 test = vec3(1.0, 1.0, 1.0);
+bool foo = false;
+int value = 3;
+float fVal = 3.5;
+
+The following types are supported as custom uniforms:
+int
+float
+bool
+vec2
+vec3
+vec4
+
+The following syntax errors are indicated in the console for the user:
+- Not typing a statement of the above form.
+- Not using the assignment operator in the statement.
+- Using the wrong number of arguments when adding a vec2, vec3, or vec4 uniform.
+
 ##Description of Methods Used
 
-- CPE 430 to create Uniform programming language
+- Javascript to parse user-friendly uniform statements to objects for THREE.js parameters
 - Three.js documentation to add uniforms and textures
+- Mozilla Developer Network for Javascript documentation
 - Adobe Premier Pro to create the video
-- Mozilla JavaScript documentation
 
 ##Summary and Future Work
 
