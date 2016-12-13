@@ -29,7 +29,7 @@ On this fork we will be adding support for custom uniforms to Shdr. This will al
 
 ##Description of Methods Used
 
-CPE 430 to create Uniform programming language
+- CPE 430 to create Uniform programming language
 
 ##Summary and Future Work
 
